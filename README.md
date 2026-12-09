@@ -1,19 +1,108 @@
-# React + Vite
+# ComponentsLibrary
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A reusable React UI component library built with React 19 and Vite.
 
-Currently, two official plugins are available:
+## Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- **React 19** (`react`, `react-dom`)
+- **Vite 8** with `@vitejs/plugin-react` and `babel-plugin-react-compiler`
+- **ESLint 10** (`eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`)
 
-## React Compiler
+## Getting Started
 
-The React Compiler is enabled on this template. See [this documentation](https://react.dev/learn/react-compiler) for more information.
+Install dependencies:
 
-Note: This will impact Vite dev & build performances.
-You can also try [the experimental native React Compiler support in plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md#rust-react-compiler) by using `compiler: true` in the plugin options instead of using the Babel plugin.
+```bash
+npm install
+```
 
-## Expanding the ESLint configuration
+Start the development server:
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+```bash
+npm run dev
+```
+
+## Available Scripts
+
+| Script | Description |
+| --- | --- |
+| `npm run dev` | Start the Vite development server with HMR |
+| `npm run build` | Build the production bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
+| `npm run lint` | Run ESLint across the workspace |
+
+## Project Structure
+
+```text
+src/
+├── assets/
+│   ├── badges/
+│   │   ├── Badges.jsx
+│   │   └── Badges.css
+│   ├── banners/
+│   │   ├── Banners.jsx
+│   │   └── Banners.css
+│   ├── cards/
+│   │   ├── Cards.jsx
+│   │   └── Cards.css
+│   ├── tertimonials/
+│   │   ├── Tertimonial.jsx
+│   │   └── Tertimonial.css
+│   ├── toast/
+│   │   ├── Toast.jsx
+│   │   └── Toast.css
+│   └── tooltip/
+│       ├── Tooltip.jsx
+│       └── Tooltip.css
+├── image/
+│   ├── success.png
+│   ├── error.png
+│   ├── warning.png
+│   └── neutral.png
+├── App.jsx
+├── App.css
+├── index.css
+└── main.jsx
+```
+
+## Components
+
+### `Badges` (`src/assets/badges/Badges.jsx`)
+
+Renders a styled badge label.
+
+- **Props:**
+  - `children`: Badge text/content
+  - `shape` (default `"square"`): `"square"` | `"pill"`
+  - `color` (default `"grey"`): `"grey"` | `"red"` | `"yellow"` | `"green"` | `"blue"` | `"indigo"` | `"purple"` | `"pink"`
+
+```jsx
+import Badges from "./assets/badges/Badges"
+
+<Badges shape="pill" color="blue">Badge</Badges>
+```
+
+### `Banners` (`src/assets/banners/Banners.jsx`)
+
+Renders a notification banner with a status icon, heading, and optional body text.
+
+- **Props:**
+  - `variant` (default `"success"`): `"success"` | `"error"` | `"warning"` | `"neutral"`
+  - `children` (optional): Additional description rendered inside `<p>`
+
+```jsx
+import Banners from "./assets/banners/Banners"
+
+<Banners variant="success">
+  Your changes have been saved.
+</Banners>
+```
+
+### In Progress / Scaffolded
+
+The following component files are currently scaffolded under `src/assets/` and awaiting implementation:
+
+- `Cards` (`src/assets/cards/Cards.jsx`)
+- `Tertimonial` (`src/assets/tertimonials/Tertimonial.jsx`)
+- `Toast` (`src/assets/toast/Toast.jsx`)
+- `Tooltip` (`src/assets/tooltip/Tooltip.jsx`)

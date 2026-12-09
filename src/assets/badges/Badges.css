@@ -1,0 +1,255 @@
+.square-grey {
+    border-radius: 4px;
+    background: #F3F4F6;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #1F2937;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-red {
+    border-radius: 4px;
+    background: #FEE2E2;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #991B1B;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-yellow {
+    border-radius: 4px;
+    background: #FEF3C7;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #92400E;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-green {
+    border-radius: 4px;
+    background: #D1FAE5;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #065F46;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-blue {
+    border-radius: 4px;
+    background: #DBEAFE;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #1E40AF;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-indigo {
+    border-radius: 4px;
+    background: #E0E7FF;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #3730A3;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-purple {
+    border-radius: 4px;
+    background: #EDE9FE;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #5B21B6;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.square-pink {
+    border-radius: 4px;
+    background: #FCE7F3;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #9D174D;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-grey {
+    border-radius: 12px;
+    background: #F3F4F6;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #1F2937;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-red {
+    border-radius: 12px;
+    background: #FEE2E2;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #991B1B;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-yellow {
+    border-radius: 12px;
+    background: #FEF3C7;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #92400E;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-blue {
+    border-radius: 12px;
+    background: #D1FAE5;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #065F46;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-blue {
+    border-radius: 12px;
+    background: #DBEAFE;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #1E40AF;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-indigo {
+    border-radius: 12px;
+    background: #E0E7FF;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #3730A3;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-purple {
+    border-radius: 12px;
+    background: #EDE9FE;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #5B21B6;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}
+
+.pill-pink {
+    border-radius: 12px;
+    background: #FCE7F3;
+    padding-left: 12px;
+    padding-right: 12px;
+    padding-top: 2px;
+    padding-bottom: 2px;
+    color: #9D174D;
+    max-width: 67px;
+    max-height: 24px;
+    font-style: Inter;
+    font-weight: 500;
+    font-size: 14px;
+    align-content: center;
+}

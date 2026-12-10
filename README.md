@@ -1,11 +1,11 @@
 # ComponentsLibrary
 
-A reusable React UI component library built with React 19 and Vite.
+A reusable React UI component library and interactive showcase built with React 19 and Vite by Mokshit Kumar Verma.
 
 ## Tech Stack
 
 - **React 19** (`react`, `react-dom`)
-- **Vite 8** with `@vitejs/plugin-react` and `babel-plugin-react-compiler`
+- **Vite 8** with `@vitejs/plugin-react`, `@rolldown/plugin-babel`, and `babel-plugin-react-compiler`
 - **ESLint 10** (`eslint`, `eslint-plugin-react-hooks`, `eslint-plugin-react-refresh`)
 
 ## Getting Started
@@ -58,7 +58,8 @@ src/
 │   ├── success.png
 │   ├── error.png
 │   ├── warning.png
-│   └── neutral.png
+│   ├── neutral.png
+│   └── pfp.jpg
 ├── App.jsx
 ├── App.css
 ├── index.css
@@ -67,14 +68,16 @@ src/
 
 ## Components
 
+The root application ([src/App.jsx](src/App.jsx)) renders an interactive showcase for every component below.
+
 ### `Badges` (`src/assets/badges/Badges.jsx`)
 
-Renders a styled badge label.
+Compact status tags with configurable shape and color themes.
 
 - **Props:**
-  - `children`: Badge text/content
+  - `children`: Badge label content
   - `shape` (default `"square"`): `"square"` | `"pill"`
-  - `color` (default `"grey"`): `"grey"` | `"red"` | `"yellow"` | `"green"` | `"blue"` | `"indigo"` | `"purple"` | `"pink"`
+  - `color` (default `"grey"`): `"grey"` | `"red"` | `"yellow"` | `"green"` (square) | `"blue"` | `"indigo"` | `"purple"` | `"pink"`
 
 ```jsx
 import Badges from "./assets/badges/Badges"
@@ -84,25 +87,87 @@ import Badges from "./assets/badges/Badges"
 
 ### `Banners` (`src/assets/banners/Banners.jsx`)
 
-Renders a notification banner with a status icon, heading, and optional body text.
+Contextual callout banner with a status icon, heading, and optional description.
 
 - **Props:**
-  - `variant` (default `"success"`): `"success"` | `"error"` | `"warning"` | `"neutral"`
-  - `children` (optional): Additional description rendered inside `<p>`
+  - `variant` (default `"success"`): `"success"` | `"warning"` | `"error"` | `"neutral"`
+  - `children` (optional): Description rendered inside `<p>`
 
 ```jsx
 import Banners from "./assets/banners/Banners"
 
 <Banners variant="success">
-  Your changes have been saved.
+  Your changes have been saved and published to production.
 </Banners>
 ```
 
-### In Progress / Scaffolded
+### `Cards` (`src/assets/cards/Cards.jsx`)
 
-The following component files are currently scaffolded under `src/assets/` and awaiting implementation:
+Feature card with an elevated top icon badge, heading, and body copy.
 
-- `Cards` (`src/assets/cards/Cards.jsx`)
-- `Tertimonial` (`src/assets/tertimonials/Tertimonial.jsx`)
-- `Toast` (`src/assets/toast/Toast.jsx`)
-- `Tooltip` (`src/assets/tooltip/Tooltip.jsx`)
+- **Props:**
+  - `title` (default `"no title"`): Card heading
+  - `children` (default `"no description"`): Card body content
+
+```jsx
+import Cards from "./assets/cards/Cards"
+
+<Cards title="Easy Deployment">
+  Ac tincidunt sapien vehicula erat auctor pellentesque rhoncus.
+</Cards>
+```
+
+### `Tertimonial` (`src/assets/tertimonials/Tertimonial.jsx`)
+
+Customer testimonial section supporting both a portrait-image layout and a brand-only layout when `imgSrc` is omitted or `null`.
+
+- **Props:**
+  - `children`: Testimonial quote text (used when `imgSrc` is provided)
+  - `campanyName`: Company or brand name
+  - `imgSrc` (default `null`): Imported image or image URL
+  - `authDes`: Object `{ name, role }` displayed when `imgSrc` is provided
+
+```jsx
+import Tertimonial from "./assets/tertimonials/Tertimonial"
+import pfp from "./image/pfp.jpg"
+
+<Tertimonial
+  imgSrc={pfp}
+  campanyName="Workcation"
+  authDes={{ name: "May Andersons", role: "CTO" }}
+>
+  Customer quote goes here.
+</Tertimonial>
+```
+
+### `Tooltip` (`src/assets/tooltip/Tooltip.jsx`)
+
+Click-to-toggle popover tooltip with dynamic arrow positioning and `dark` / `light` color themes.
+
+- **Props:**
+  - `children` (default `"no title"`): Trigger label and tooltip heading
+  - `description` (default `"no description"`): Tooltip body text
+  - `type` (default `"dark"`): `"dark"` | `"light"`
+  - `color` (default `null`): `null` | `"blue"` | `"pink"` | `"green"`
+
+```jsx
+import Tooltip from "./assets/tooltip/Tooltip"
+
+<Tooltip type="dark" color="blue" description="Helpful tooltip details.">
+  Dark Blue
+</Tooltip>
+```
+
+### `Toast` (`src/assets/toast/Toast.jsx`)
+
+Fixed-position notification alert that slides in at the top of the viewport and auto-dismisses after 3 seconds.
+
+- **Props:**
+  - `variant` (default `"success"`): `"success"` | `"warning"` | `"error"` | `"neutral"`
+  - `children` (default `null`): Optional alert message
+
+```jsx
+import Toast from "./assets/toast/Toast"
+
+<Toast variant="success">Your work has been saved.</Toast>
+```

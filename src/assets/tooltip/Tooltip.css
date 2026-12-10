@@ -27,14 +27,12 @@
     animation: tooltipFade 0.25s ease both;
 }
 
-/* Icon */
 .tooltip-icon {
     flex-shrink: 0;
     font-size: 21px;
     padding-top: 1px;
 }
 
-/* Content */
 .tooltip-content {
     flex: 1;
     min-width: 0;
@@ -52,7 +50,6 @@
     line-height: 1.45;
 }
 
-/* Close button */
 .tooltip-close {
     position: absolute;
     top: 12px;
@@ -72,7 +69,6 @@
     opacity: 0.7;
 }
 
-/* Arrow */
 .tooltip-arrow {
     position: absolute;
     bottom: -10px;
@@ -85,7 +81,6 @@
     border-radius: 2px;
 }
 
-/* Animation */
 @keyframes tooltipFade {
     from {
         opacity: 0;
@@ -98,7 +93,6 @@
     }
 }
 
-/* Responsive */
 @media (max-width: 480px) {
     .tooltip {
         width: min(280px, calc(100vw - 40px));

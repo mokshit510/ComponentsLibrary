@@ -21,14 +21,12 @@
     animation: toastSlideIn 0.4s ease both;
 }
 
-/* Success icon */
 .icon {
     width: 32px;
     height: 32px;
     flex-shrink: 0;
 }
 
-/* Text content */
 .content h3 {
     margin: 2px 0 10px;
     font-size: 21px;
@@ -41,13 +39,11 @@
     line-height: 1.4;
 }
 
-/* Hover effect */
 .toast:hover {
     transform: translateY(-3px);
     box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12);
 }
 
-/* Responsive */
 @media (max-width: 480px) {
     .toast {
         padding: 18px;

@@ -1,0 +1,108 @@
+* {
+    box-sizing: border-box;
+}
+
+.tooltip-wrapper {
+    position: relative;
+    display: inline-block;
+    margin: 20px;
+}
+
+.tooltip {
+    position: absolute;
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    width: 280px;
+    padding: 20px;
+
+    bottom: calc(100% + 15px);
+    left: 50%;
+
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+
+    transform: translateX(-50%);
+    animation: tooltipFade 0.25s ease both;
+}
+
+/* Icon */
+.tooltip-icon {
+    flex-shrink: 0;
+    font-size: 21px;
+    padding-top: 1px;
+}
+
+/* Content */
+.tooltip-content {
+    flex: 1;
+    min-width: 0;
+}
+
+.tooltip-content h3 {
+    margin: 0 0 7px;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.tooltip-content p {
+    margin: 0;
+    font-size: 15px;
+    line-height: 1.45;
+}
+
+/* Close button */
+.tooltip-close {
+    position: absolute;
+    top: 12px;
+    right: 15px;
+
+    border: none;
+    background: transparent;
+
+    font-size: 27px;
+    line-height: 1;
+    cursor: pointer;
+
+    transition: opacity 0.2s ease;
+}
+
+.tooltip-close:hover {
+    opacity: 0.7;
+}
+
+/* Arrow */
+.tooltip-arrow {
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+
+    width: 20px;
+    height: 20px;
+
+    transform: translateX(-50%) rotate(45deg);
+    border-radius: 2px;
+}
+
+/* Animation */
+@keyframes tooltipFade {
+    from {
+        opacity: 0;
+        transform: translate(-50%, 8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translate(-50%, 0);
+    }
+}
+
+/* Responsive */
+@media (max-width: 480px) {
+    .tooltip {
+        width: min(280px, calc(100vw - 40px));
+        padding: 17px;
+        gap: 12px;
+    }
+}
